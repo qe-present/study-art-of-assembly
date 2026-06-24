@@ -5,6 +5,8 @@
 *.ilk
 *.lst
 *.map
+*.lnk
+
 
 # 编辑器/IDE
 .vs/
