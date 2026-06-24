@@ -1,0 +1,12 @@
+# MASM 编译输出
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lst
+*.map
+
+# 编辑器/IDE
+.vs/
+.idea/
+*.swp
